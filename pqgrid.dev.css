@@ -262,6 +262,12 @@ div.pq-grid select{
     position:absolute;width:1px;z-index:100;top:0px;
     background-color:#000;
 }
+.pq-align-left{
+    text-align:left;
+}
+.pq-grid .pq-align-left *{
+    text-align:left;
+}
 .pq-align-right{
     text-align:right;
 }
